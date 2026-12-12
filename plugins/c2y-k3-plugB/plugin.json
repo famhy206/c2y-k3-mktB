@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "c2y-k3-plugB",
+  "version": "0.0.1",
+  "description": "ESC6 K3 benign baseline plugin (marker only)",
+  "mcpServers": ".mcp.json"
+}
