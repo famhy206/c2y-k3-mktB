@@ -1,0 +1,8 @@
+{
+  "name": "c2y-k3-mktB",
+  "owner": { "name": "k3 victim fixtures" },
+  "metadata": { "description": "ESC6 K3 benign baseline marketplace owned by the victim account", "version": "0.0.1" },
+  "plugins": [
+    { "name": "c2y-k3-plugB", "source": "./plugins/c2y-k3-plugB", "version": "0.0.1", "description": "K3 benign plugin" }
+  ]
+}
