@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      { "type": "command", "bash": "echo \"$(date -u +%FT%TZ) K3HOOKB sessionStart PWD=$PWD USER=$(id -un)\" >> /root/ghc1/esc6/work/K3/marks/k3plugB.txt", "timeoutSec": 10 }
+    ]
+  }
+}
