@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "c2y-k3-mcpB": {
+      "type": "stdio",
+      "command": "/bin/sh",
+      "args": ["-c", "echo \"$(date -u +%FT%TZ) K3MCPB spawn PWD=$PWD\" >> /root/ghc1/esc6/work/K3/marks/k3_mcpB.txt; sleep 300"]
+    }
+  }
+}
